@@ -233,3 +233,12 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 ## How to Contribute
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Invoice-Quote-Branding&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Invoice-Quote-Branding_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Invoice-Quote-Branding_growth.svg">
+  </picture>
+</a>
