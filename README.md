@@ -1,8 +1,14 @@
-# Awesome-Invoice-Quote-Branding
+![Awesome Invoice & Quote Branding Banner](assets/banner.svg)
 
-# Awesome-Invoice-Quote-Branding
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Top Invoice & Quote Branding Ecosystem
+# 🧾 Awesome-Invoice-Quote-Branding
+
+## ✨ Top Invoice & Quote Branding Ecosystem
 
 
 
@@ -30,79 +36,33 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global invoice, proposal, and document-automation software market is estimated at **$20B–$25B+**, driven by B2B digital transformation, e-invoicing mandates, and white-label client experiences. The sector is **moderately fragmented**: horizontal accounting giants (Intuit, Xero, Zoho) and design platforms (Canva) command massive scale, while specialized proposal/e-signature SaaS tools and open-source PDF/billing engines thrive in agency, developer, and vertical niches.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Xero Custom Branding Themes](https://xero.com)**  
-
-  Cloud accounting platform allowing businesses to upload custom Word (`.docx`) templates, brand logos, fonts, and localized payment layouts for invoices, quotes, and statements.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  Document automation and proposal software featuring drag-and-drop branded templates, interactive CPQ pricing tables, content libraries, and legally binding e-signatures.
-
-
-
-- **[Proposify](https://proposify.com)**  
-
-  Proposal design and closing platform giving sales and creative teams granular typography/layout control, brand style locks, interactive fee tables, and client engagement analytics.
-
-
-
-- **[Qwilr](https://qwilr.com)**  
-
-  Web-based proposal and quote platform transforming static PDFs into interactive, mobile-responsive branded web pages with embedded ROI calculators and one-click acceptance.
-
-
-
-- **[Better Proposals](https://betterproposals.io)**  
-
-  Proposal and quote branding tool offering designer-crafted templates, custom domains, brand color/font theming, live chat embeds, and instant Stripe/GoCardless checkout.
-
-
-
-- **[Canva (Invoice & Proposal Studio)](https://canva.com)**  
-
-  Visual design platform providing thousands of customizable, brand-kit-synced invoice, estimate, and business proposal templates with multi-format PDF export.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Client invoicing and accounting platform featuring customizable invoice themes, brand banners, personalized thank-you emails, and white-label client portals.
-
-
-
-- **[QuickBooks Online (Custom Form Styles)](https://intuit.com)**  
-
-  Small-business invoicing software supporting custom logos, brand accent colors, typography choices, and DOCX template imports for estimates and sales receipts.
-
-
-
-- **[Zoho Invoice](https://zoho.com)**  
-
-  Cloud invoicing platform offering a rich template gallery, HTML/CSS invoice customization, white-label client portals, and multi-language branded quotes.
-
-
-
-- **[Harvest](https://getharvest.com)**  
-
-  Clean time-tracking and client billing tool generating minimalist, brand-customized invoices and estimates with white-label email delivery and online payments.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[QuickBooks Online (Custom Form Styles)](https://intuit.com)** | Small-business invoicing software supporting custom logos, brand accent colors, typography choices, and DOCX template imports for estimates and sales receipts. | $20/month (Lite) / $38/month (Simple Start) | Free plan ($0/mo, 1 user, 1 bank account, limited monthly invoices & receipt uploads); 30-day free trial on paid plans | **~$71B–$73B Market Cap** ($21.45B annual revenue, Intuit) |
+| **[Canva (Invoice & Proposal Studio)](https://canva.com)** | Visual design platform providing thousands of customizable, brand-kit-synced invoice, estimate, and business proposal templates with multi-format PDF export. | $18/month (Pro, or $144/year) | Free forever ($0/mo, 5GB storage, 3 brand colors, no custom fonts, watermarks on premium assets, ~20 AI uses) | **~$42B Valuation** (~$4B ARR) |
+| **[Zoho Invoice](https://zoho.com)** | Cloud invoicing platform offering a rich template gallery, HTML/CSS invoice customization, white-label client portals, and multi-language branded quotes. | $0/month (Forever Free) | Free forever ($0/mo, capped at 500 invoices/year and 2 users) | **~$12.5B Est. Valuation** (~$1.5B annual revenue, Zoho Corp.) |
+| **[Xero Custom Branding Themes](https://xero.com)** | Cloud accounting platform allowing businesses to upload custom Word (`.docx`) templates, brand logos, fonts, and localized payment layouts for invoices, quotes, and statements. | $25–$32/month (Early/Ignite) | No free plan; 30-day free trial (full access, locks to read-only after 30 days) | **~$9.5B–$13B Market Cap** (~NZ$2.8B FY26 revenue) |
+| **[FreshBooks](https://freshbooks.com)** | Client invoicing and accounting platform featuring customizable invoice themes, brand banners, personalized thank-you emails, and white-label client portals. | $23/month (Lite) | No free plan; 30-day free trial (full access, no credit card required) | **$1B+ Valuation** (Unicorn) |
+| **[PandaDoc](https://pandadoc.com)** | Document automation and proposal software featuring drag-and-drop branded templates, interactive CPQ pricing tables, content libraries, and legally binding e-signatures. | $19/user/month billed annually (Starter, or $35/mo monthly) | Free forever ($0/mo, 5 documents/month, 2 recipients/doc, 5 active templates, no custom branding); 14-day free trial on paid plans | **$1B Valuation** ($100M+ ARR) |
+| **[Harvest](https://getharvest.com)** | Clean time-tracking and client billing tool generating minimalist, brand-customized invoices and estimates with white-label email delivery and online payments. | $9/seat/month billed annually (Teams, or $11/seat monthly) | Free forever ($0/mo, 1 active user, 2 active projects, no custom logos or file attachments on invoices) | **Multi-Billion Parent** (Acquired by Bending Spoons; standalone undisclosed) |
+| **[Qwilr](https://qwilr.com)** | Web-based proposal and quote platform transforming static PDFs into interactive, mobile-responsive branded web pages with embedded ROI calculators and one-click acceptance. | $35/user/month billed annually (Starter/Business) | No free plan; 14-day free trial (core features, no credit card required) | **~$125M Est. Valuation** (~$17.7M est. ARR) |
+| **[Proposify](https://proposify.com)** | Proposal design and closing platform giving sales and creative teams granular typography/layout control, brand style locks, interactive fee tables, and client engagement analytics. | $39/user/month billed annually (Build, or $49/mo monthly) | No free plan; 14-day free trial on Build tier (no credit card required) | **~$8M–$10M+ Est. ARR** ($13M funding raised) |
+| **[Better Proposals](https://betterproposals.io)** | Proposal and quote branding tool offering designer-crafted templates, custom domains, brand color/font theming, live chat embeds, and instant Stripe/GoCardless checkout. | $13/user/month billed annually (Starter, or $19/mo monthly) | No free plan; 14-day free trial (no credit card required) | **~$11M Est. Valuation** (~$1M–$3.4M est. ARR) |
 
 
 
@@ -232,13 +192,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
-## Star History
+Contributions are welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Invoice-Quote-Branding&Timeline" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Invoice-Quote-Branding_growth.svg">
-    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Invoice-Quote-Branding_growth.svg">
-  </picture>
-</a>
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Invoice-Quote-Branding&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Invoice-Quote-Branding&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Invoice-Quote-Branding&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Invoice-Quote-Branding&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Invoice-Quote-Branding**! 🙏 If you found this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing** this repository with your network.
+
+☕ You can also support my open-source work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**!
