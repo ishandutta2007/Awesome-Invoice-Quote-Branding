@@ -206,3 +206,12 @@ Contributions are welcome! Open a PR to add or update entries. Keep descriptions
 Thank you for exploring **Awesome-Invoice-Quote-Branding**! 🙏 If you found this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing** this repository with your network.
 
 ☕ You can also support my open-source work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**!
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Invoice-Quote-Branding&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Invoice-Quote-Branding_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Invoice-Quote-Branding_growth.svg">
+  </picture>
+</a>
